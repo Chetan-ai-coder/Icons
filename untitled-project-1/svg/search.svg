@@ -1,0 +1,9 @@
+<svg viewBox="0 0 13 13" fill="none" width="32" height="32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {color: currentColor;
+            --color0: #666;
+            --color1: #808080;
+        }
+    </style>
+    <path fill="var(--color1, #808080)" clip-rule="evenodd" d="M1.2 5.1c0-2.1539 1.7461-3.9 3.9-3.9S9 2.9461 9 5.1 7.2539 9 5.1 9 1.2 7.2539 1.2 5.1zM5.1 0C2.2834 0 0 2.2834 0 5.1s2.2834 5.1 5.1 5.1c1.1559 0 2.222-0.3846 3.0773-1.0327l3.4277 3.4277c0.2734 0.2733 0.7166 0.2733 0.99 0 0.2733-0.2734 0.2733-0.7166 0-0.99L9.1673 8.1773C9.8155 7.322 10.2 6.2559 10.2 5.1 10.2 2.2834 7.9167 0 5.1 0z" fill-rule="evenodd" />
+</svg>
